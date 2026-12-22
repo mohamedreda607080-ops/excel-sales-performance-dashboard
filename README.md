@@ -6,7 +6,7 @@ An interactive Excel dashboard exploring retail sales and profitability by produ
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Sales%20Performance%20Dashboard.png)
+![Sales Performance Dashboard](Sales Performance Dashboard.xlsx)
 
 Open [Sales Performance Dashboard.xlsx](Sales%20Performance%20Dashboard.xlsx) in Microsoft Excel and select the **DashBoard** sheet.
 
